@@ -1,7 +1,7 @@
 ## Contents
-1. [User](https://github.com/elizawimberly/flickr_group_project/wiki/API-Documentation#user-authenticationauthorization)
-2. [Photos](https://github.com/elizawimberly/flickr_group_project/wiki/API-Documentation#stories)
-3. [Albums](https://github.com/elizawimberly/flickr_group_project/wiki/API-Documentation#comments)
+1. [User](https://github.com/elizawimberly/medium_clone/wiki/API-Documentation#user-authenticationauthorization)
+2. [Stories](https://github.com/elizawimberly/medium_clone/wiki/API-Documentation#stories)
+3. [Comments](https://github.com/elizawimberly/medium_clone/wiki/API-Documentation#comments)
 
 ---
 
