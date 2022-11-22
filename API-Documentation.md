@@ -1,7 +1,8 @@
 ## Contents
-1. [User](https://github.com/elizawimberly/medium_clone/wiki/API-Documentation#user-authenticationauthorization)
-2. [Stories](https://github.com/elizawimberly/medium_clone/wiki/API-Documentation#stories)
-3. [Comments](https://github.com/elizawimberly/medium_clone/wiki/API-Documentation#comments)
+
+* User
+* Stories
+* Comments
 
 ---
 
