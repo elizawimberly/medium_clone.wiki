@@ -1,4 +1,4 @@
-## Welcome to the Medium API Wiki!
+## Welcome to the Medium Clone Wiki!
 
 ---
 
