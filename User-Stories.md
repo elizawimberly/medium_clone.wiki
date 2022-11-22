@@ -102,7 +102,8 @@ _As a user, I want to add a comment to a story that has been uploaded by myself 
 
 ### View Comments
 
-_As a user, I want to view all comments posted to a story
+_As a user, I want to view all comments posted to a story_
+
 * When I navigate to a Story Detail Page, all of the existing comments for that story are rendered below the story
 
 ### Update a Comment I Have Posted
