@@ -1,12 +1,12 @@
 ## Contents
 
-1. [Accounts](https://github.com/elizawimberly/medium_clone/wiki/Feature-List#accounts)
-2. [Stories](https://github.com/elizawimberly/medium_clone/wiki/Feature-List#stories)
-3. [Comments](https://github.com/elizawimberly/medium_clone/wiki/Feature-List#comments)
-4. [Follows](https://github.com/elizawimberly/medium_clone/wiki/Feature-List#follows)
-4. [Likes](https://github.com/elizawimberly/medium_clone/wiki/Feature-List#likes)
-5. [Bonus: Categories](https://github.com/elizawimberly/medium_clone/wiki/Feature-List#categories)
-6. [Bonus: Bookmarks](https://github.com/elizawimberly/medium_clone/wiki/Feature-List#bookmarks)
+* Accounts
+* Stories
+* Comments
+* Follows
+* Likes
+* Bonus: Categories
+* Bonus: Bookmarks
 
 ---
 
