@@ -71,7 +71,8 @@ _As a user, I want to view my stories_
 
 ### View a Single Story and related info about that Story
 
-_As a user, I want to view a single story with comments that belong to that story
+_As a user, I want to view a single story with comments that belong to that story_
+
 * When I click on a story in the feed of all stories, I am redirected to a single story page, with information about that story and comments posted about that story.
 
 
@@ -95,6 +96,7 @@ _As a user, I want to delete a story I have posted_
 ### Post a Comment
 
 _As a user, I want to add a comment to a story that has been uploaded by myself or by another user_
+
 * When a I navigate to a Story Details Page for a story that was uploaded by myself or another user, I am able to add a comment in the new comment field and post that comment
 
 
@@ -113,5 +115,6 @@ _As a user, I want to update a comment I have posted_
 ### Delete A Comment
 
 _As a user, I want to delete a comment I have posted_
+
 * When I navigate to a Story Details Page, if a posted comment belongs to me, I am able to delete the comment
 
