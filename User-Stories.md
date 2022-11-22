@@ -1,10 +1,9 @@
 ## Contents
 
 * Users
-* Photos
-* Albums
+* Stories
 * Comments
-* Tags
+
 
 --- 
 
@@ -39,7 +38,7 @@ _As a registered and unauthorized user, I want to be able to log in to the websi
 _As a logged in user, I want to log out via an easy to find log out button on the navigation bar._
 
 * While on any page of the site:
-  * I can log out of my account and be redirected to the Flickr Splash Page.
+  * I can log out of my account and be redirected to the Medium Clone Splash Page.
     * So that I can easily log out to keep my information secure.
 
 ### Demo User
@@ -52,71 +51,42 @@ _As an unregistered and unauthorized user, I would like an easy to find and clea
 
 ---
 
-## Photos
+## Stories
 
-### Post a Photo
+### Post a Story
 
-_As a user, I want to upload a photo._
+_As a user, I want to upload a story._
 
 * While on any page of the site:
-  * I can click on the cloud icon on the nav bar that redirect me to an upload photo page where I can 
-      input the photo url
-  * Once I upload the photo data, I can add tags to the photo or add the photo to an album
+  * I can click on the write icon on the nav bar that will redirect me to an upload story page where I can 
+      input the story title and content
+  * Once I upload the story data, I can add a comment to the story I have posted
 
 
-### View Photos
+### View Stories
 
-_As a user, I want to view my photos or another user’s photos_
+_As a user, I want to view my stories_
 
-* When a I navigate to a user photo stream I am able to see all the photos - this can be either my own 
-    photo stream, or that of another user
+* When a I navigate to my profile I am able to see all the stories that I have published
 
+### View a Single Story and related info about that Story
 
-### View a Single Photo and related info about that Photo
-
-_As a user, I want to view a single photo with it’s information, comments, and tags_
-* When I click on a photo in a photo stream, I am redirected to a single photo page, with information about that photo, comments posted about that photo, and tags added to that photo
+_As a user, I want to view a single story with comments that belong to that story
+* When I click on a story in the feed of all stories, I am redirected to a single story page, with information about that story and comments posted about that story.
 
 
-### Update a Photo I Have Posted
+### Update a Story I Have Posted
 
-_As a user, I want to update information about a photo_
+_As a user, I want to update a story I have posted_
 
-* When I am on a single photo page, and the photo belongs to me, I am able to update the name or description of the photo
-
-
-### Delete a Photo I Have Posted
-
-_As a user, I want to delete a photo I have posted_
-
-* When I am on a Photo Detail Page, and the photo belongs to me, I am able to delete the photo by clicking a Delete My Photo button
-
----
-
-## Albums
-
-### Create an Album
-
-_As a user, I want to create an album_
-* When I am on a profile page, I can click on the link in the profile nav bar called ‘Albums’, that will redirect me to a page where I have the option to create a new album
+* When I am on a single story page, and the story belongs to me, I am able to update the story
 
 
-### View an Album
+### Delete a Story I Have Posted
 
-_As a user, I want to view an album of photos_
-* When I am on my own profile page, I can click on the link in the profile nav bar called ‘Albums’, that will redirect to a page where I can see all the albums I have created and view the photos inside them
+_As a user, I want to delete a story I have posted_
 
-
-### Update an Album
-
-_As a user, I want to update an album that belongs to me_
-* When I am on my albums page, I can see all albums that belong to me, and when I select a specific album, I am directed to the album details page. From this page I can update the album name, description, and add and delete photos
-
-
-### Delete an Album
-
-_As a user, I want to delete an album that belongs to me_
-* When I am on my albums page, I can see all the albums that belong to me, and when I select a specific album, I have the option to delete that album
+* When I am on a Story Detail Page, and the story belongs to me, I am able to delete the story by clicking a Delete My Story button
 
 ---
 
@@ -124,38 +94,24 @@ _As a user, I want to delete an album that belongs to me_
 
 ### Post a Comment
 
-_As a user, I want to add a comment to a photo that has been uploaded by another user_
-* When a I navigate to a Photo Details Page for a photo that was uploaded by another user, I am able to add a comment in the new comment field and post that comment
+_As a user, I want to add a comment to a story that has been uploaded by myself or by another user_
+* When a I navigate to a Story Details Page for a story that was uploaded by myself or another user, I am able to add a comment in the new comment field and post that comment
 
 
 ### View Comments
 
-_As a user, I want to view all comments posted to a photo_
-* When I navigate to a Photo Detail Page, all of the existing comments for that photo are rendered below the photo
+_As a user, I want to view all comments posted to a story
+* When I navigate to a Story Detail Page, all of the existing comments for that story are rendered below the story
+
+### Update a Comment I Have Posted
+
+_As a user, I want to update a comment I have posted_
+
+* When I am on a single story page with all comments rendered below that story. If a posted comment belongs to me, I am able to update that comment
 
 
 ### Delete A Comment
 
 _As a user, I want to delete a comment I have posted_
-* When I navigate to a Photo Details Page, if a posted comment belongs to me, I am able to delete the comment
+* When I navigate to a Story Details Page, if a posted comment belongs to me, I am able to delete the comment
 
----
-
-## Tags
-
-### Add a Tag to a Photo
-
-_As a user, I want to add a tag to a photo I have posted_
-* When I upload a photo, I am also able to add tags to the uploaded photo
-
-
-### View the Tags on a Photo
-
-_As a user, I want to see the tags related to a photo_
-* When I navigate to a Photo Details Page, I am able to see all the tags that have been added to that photo
-
-
-### Delete A Tag on a Photo
-
-_As a user, I want to delete the tags related to a photo that I posted_
-* When I navigate to a Photo Detail Page of a photo that I have updated, I am to see all the tags that have been added to that photo and I have the option to delete a tag related
