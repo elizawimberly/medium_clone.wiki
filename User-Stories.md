@@ -1,9 +1,9 @@
 ## Contents
 1. [Users](https://github.com/elizawimberly/medium_clone/wiki/User-Stories/##users)
-2. [Photos](https://github.com/elizawimberly/flickr_group_project/wiki/User-Stories/#photos)
-3. [Albums](https://github.com/elizawimberly/flickr_group_project/wiki/User-Stories/_edit#albums)
-4. [Comments](https://github.com/elizawimberly/flickr_group_project/wiki/User-Stories/_edit#comments)
-5. [Tags](https://github.com/elizawimberly/flickr_group_project/wiki/User-Stories/_edit#tags)
+2. [Photos](https://github.com/elizawimberly/medium_clone/wiki/User-Stories/##photos)
+3. [Albums](https://github.com/elizawimberly/medium_clone/wiki/User-Stories/##albums)
+4. [Comments](https://github.com/elizawimberly/medium_clone/wiki/User-Stories/##comments)
+5. [Tags](https://github.com/elizawimberly/medium_clone/wiki/User-Stories/##tags)
 
 --- 
 
