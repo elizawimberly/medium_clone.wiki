@@ -4,6 +4,11 @@
 3. [Albums](https://github.com/elizawimberly/medium_clone/wiki/User-Stories/##albums)
 4. [Comments](https://github.com/elizawimberly/medium_clone/wiki/User-Stories/##comments)
 5. [Tags](https://github.com/elizawimberly/medium_clone/wiki/User-Stories/##tags)
+* Users
+* Photos
+* Albums
+* Comments
+* Tags
 
 --- 
 
