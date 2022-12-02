@@ -16,7 +16,6 @@
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in.
 * Logged in users are directed to their profile page which displays their stories.
-* Logged out users are directed to the Splash Page.
 
 ---
 
@@ -35,6 +34,7 @@
 * Logged in users can comment on their own story and other user's stories
 * Logged in users can edit comments that belong to them
 * Logged in users can delete comments that belong to them
+* Logged in users can delete any comments that are posted on a story that was created by the logged in user
 
 
 ---
